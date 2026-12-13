@@ -2,7 +2,7 @@
 
 **Backend Developer** in fintech & lending · Tucumán, Argentina · Remote
 
-I build and maintain backend services for the lending business of a digital wallet at **Wayni**: REST APIs, integrations, workflow automation and bulk data processing across a 10+ microservice architecture. I own features end to end, from requirements and technical design to deployment and production support.
+I build and maintain backend services for the lending business of a digital wallet at **Wayni**: REST APIs, integrations, workflow automation and bulk data processing across an ecosystem of 20+ microservices and projects. I own features end to end, from requirements and technical design to deployment and production support.
 
 I use **AI-assisted and Spec-Driven Development (SDD)** in my daily work (Claude, Cursor) for requirements analysis, code generation and review, and technical documentation. Lately I've been building **LLM agents with human-in-the-loop approval** in Python.
 
