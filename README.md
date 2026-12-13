@@ -1,6 +1,6 @@
 # Hi, I'm Rosendo 👋
 
-**Backend Developer** in fintech & lending · Tucumán, Argentina · Remote
+**Backend Developer** in fintech & lending · Argentina · Remote
 
 I build and maintain backend services for the lending business of a digital wallet at **Wayni**: REST APIs, integrations, workflow automation and bulk data processing across an ecosystem of 20+ microservices and projects. I own features end to end, from requirements and technical design to deployment and production support.
 
